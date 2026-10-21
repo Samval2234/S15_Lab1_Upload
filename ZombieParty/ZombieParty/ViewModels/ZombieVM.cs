@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc.Rendering;
+﻿using Microsoft.AspNetCore.Mvc.ModelBinding.Validation;
+using Microsoft.AspNetCore.Mvc.Rendering;
 using ZombieParty.Models;
 
 namespace ZombieParty.ViewModels
@@ -10,6 +11,7 @@ namespace ZombieParty.ViewModels
 
         // Pour créer les deux listes déroulantes
         public IEnumerable<SelectListItem>? ZombieTypeSelectList { get; set; }
+
 
     }
 }
